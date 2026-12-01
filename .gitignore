@@ -1,0 +1,21 @@
+# Identifiants Kubernetes
+.kube/
+kubeconfig
+kubeconfig*
+k3s.yaml
+k3s-projet.yaml
+
+# Secrets et identifiants
+.env
+.env.*
+*.key
+*.pem
+secrets.yaml
+
+# IDE
+.vscode/
+.idea/
+
+# Fichiers temporaires
+*.tmp
+*.log

@@ -1,0 +1,17 @@
+# Configuration globale des composants ArgoCD
+global:
+  nodeSelector:
+    groupe: argocd
+
+# Désactivation de l'authentification externe
+dex:
+  enabled: false
+
+# Désactivation de Redis en haute disponibilité
+redis-ha:
+  enabled: false
+
+# Configuration du serveur ArgoCD
+configs:
+  params:
+    server.insecure: true
