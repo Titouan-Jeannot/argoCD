@@ -9,7 +9,7 @@ spec:
   project: default
 
   source:
-    repoURL: https://github.com/Titouan-Jeannot/projet-argocd.git
+    repoURL: https://github.com/Titouan-Jeannot/argoCD.git
     targetRevision: main
     path: manifests
 
